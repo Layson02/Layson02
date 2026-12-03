@@ -2,7 +2,7 @@
 
 * I am a Computer Science student from Brazil with a deep passion for technology.
 
-* 🌐 I am actively developing my **English communication skills (CEFR Level A2)**.
+* I am actively developing my **English communication skills (CEFR Level A2)**.
 
 ---
 
